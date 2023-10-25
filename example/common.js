@@ -17,7 +17,6 @@ const BOUNDS = [
     [37.62687, 55.75556]
 ];
 
-
 const LOCATION = {bounds: BOUNDS};
 const SOURCE = {
     id: 'osmSource',
