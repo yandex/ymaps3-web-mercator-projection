@@ -5,7 +5,7 @@ Web Mercator projection package for Yandex JS API.
 [![npm version](https://badge.fury.io/js/@yandex%2Fymaps3-web-mercator-projection.svg)](https://badge.fury.io/js/@yandex%2Fymaps3-web-mercator-projection)
 [![npm](https://img.shields.io/npm/dm/@yandex/ymaps3-web-mercator-projection.svg)](https://www.npmjs.com/package/@yandex/ymaps3-web-mercator-projection)
 
-![projection scheme](https://github.com/ymaps/ymaps3-web-mercator-projection/blob/main/projection_scheme.png?raw=true)
+![projection scheme](https://github.com/yandex/ymaps3-web-mercator-projection/blob/main/projection_scheme.png?raw=true)
 
 ## Install
 

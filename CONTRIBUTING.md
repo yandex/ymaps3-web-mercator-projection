@@ -1,60 +1,27 @@
 # Contributing
 
-> To get started in the `.env` file, you need to declare `APIKEY` and `REFERRER` https://yandex.ru/dev/maps/jsapi/doc/3.0/quickstart.html#get-api-key:
-
-To get started:
+Use Node.js from `.nvmrc` and install the locked dependencies:
 
 ```sh
 nvm use
-npm start
-```
-
-or so if you didn't create the `.env` file
-
-```sh
-APIKEY=%APIKEY% npm start
-```
-
-To check with linter:
-
-```sh
+npm ci
 npm run lint
+npm test
 ```
 
-For the final build:
+The projection tests run locally without Maps API credentials. For the development server and the production build, set `APIKEY` in your local `.env` file. For browser examples, use a key that allows your development server's referrer. See the [Maps API quickstart](https://yandex.ru/dev/maps/jsapi/doc/3.0/quickstart.html#get-api-key).
 
 ```sh
+npm start
 npm run build
+npm pack --dry-run
 ```
 
-## GitHub actions
+## GitHub Actions
 
-After you create a new tag, or just push changes to the server, ci will be launched
+`tests.yml` runs for pull requests to `main` and pushes to `main`. It uses the repository's `APIKEY` secret for the Webpack build. Fork pull requests run lint and unit tests.
 
-```sh
-npm version patch --no-git-tag-version
-git add --all
-git commit -m "New version"
-git tag 0.0.2
-git push --tags origin HEAD:main
-```
-
-or run
-
-```sh
-npm run bump
-```
-
-CI described here
-
-- `.github/workflows/release.yml` - triggered when a new tag is created
-- `.github/workflows/tests.yml` - triggers on any push to the main branch
-
-For it to work, you need to declare two secrets in the GitHub Action:
-
-- `APIKEY` - To run autotests on the JS API https://yandex.ru/dev/maps/jsapi/doc/3.0/quickstart.html#get-api-key
-- `REFERRER` - To run autotests on the JS API https://yandex.ru/dev/jsapi30/doc/ru/limit
-- `NPM_TOKEN` - To publish your package to npm
+Maintainers can run `npm run bump` from an up-to-date, clean `main` to commit a patch version and push `main` with the new tag. `release.yml` publishes tags that match `package.json` and belong to `main`. Publishing uses [npm trusted publishing](https://docs.npmjs.com/trusted-publishers/).
 
 ## Development loader
 

@@ -1,17 +1,10 @@
-<!-- BUGS: Please use this template -->
-<!-- QUESTIONS: This is not a general support forum! Ask Qs at http://stackoverflow.com/questions/tagged/ymaps3-web-mercator-projection -->
+<!-- For bug reports, please include a minimal reproduction. -->
 
-**@yandex/ymaps3-web-mercator-projection Version:**  xxxxx
+**Package version:**
 
-**Browser:**  <!-- Chrome/IE/Safary/FF -->
-**OS:**  <!-- Windows/Mac/Linux -->
-**Is React App:**  <!-- True/False -->
+**Browser and OS:**
 
-**Code**
-
-```js
-// A *self-contained* demonstration of the problem follows...
-```
+**Steps to reproduce:**
 
 **Expected behavior:**
 
